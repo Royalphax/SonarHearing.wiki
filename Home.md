@@ -5,10 +5,10 @@ When a player sneak, it will see all entities around himself, with a glowing eff
 
 <b>*</b><i>Please note that this plugin use packets, so the glowing effect is visible only for the player who has sneak.</i>
 
-This plugin was based on SQRTdude's concept: <https://youtu.be/eM9y0r885uE>
+This plugin was based on SQRTdude's concept: <a href="https://youtu.be/eM9y0r885uE" target="_blank">https://youtu.be/eM9y0r885uE</a>
 
 # Dependencies
-Sonar Hearing Plugin depends on GlowAPI and PacketListernerAPI
+Sonar Hearing Plugin depends on <a href="https://www.spigotmc.org/resources/api-glowapi-1-9-1-10.19422/" target="_blank">GlowAPI</a> and <a href="https://www.spigotmc.org/resources/api-packetlistenerapi-1-7-1-8-1-9.2930/" target="_blank">PacketListenerAPI</a>
 
 # Setup
 To setup the plugin, that's as usual:
