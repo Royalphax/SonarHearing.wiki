@@ -5,7 +5,7 @@ When a player sneak, it will see all entities around himself, with a glowing eff
 
 <b>*</b><i>Please note that this plugin use packets, so the glowing effect is visible only for the player who has sneak.</i>
 
-This plugin was based on SQRTdude's concept: <https://www.youtube.com/watch?v=eM9y0r885uE>
+This plugin was based on SQRTdude's concept: <https://youtu.be/eM9y0r885uE>
 
 # Dependencies
 Sonar Hearing Plugin depends on GlowAPI and PacketListernerAPI
@@ -36,7 +36,7 @@ color: glowing color of the entity. (By default, the color is set according to t
 Nb: "disablePlayers.yml" is a file managed by the plugin, so you haven't to use it.
 
 # Commands
-/sh to show a presentation of the plugin
-/sh [on/off] to enable/disable your hearing ability (sonar.hearing.toggle permission needed)
-/sh [on/off] <player> to enable/disable the hearing ability of a player (sonar.hearing.toggle.other permission needed)
+* /sh — show a presentation of the plugin.
+* /sh [on/off] — enable/disable your hearing ability. (<b>sonar.hearing.toggle</b> permission needed)
+* /sh [on/off] <player> — enable/disable the hearing ability of a player. (<b>sonar.hearing.toggle.other</b> permission needed)
 And don't forget that you need the <b>sonar.hearing.use</b> permission to use your ability when sneaking.
