@@ -39,4 +39,5 @@ Nb: "disablePlayers.yml" is a file managed by the plugin, so you haven't to use 
 * /sh — show a presentation of the plugin.
 * /sh [on/off] — enable/disable your hearing ability. (<b>sonar.hearing.toggle</b> permission needed)
 * /sh [on/off] <player> — enable/disable the hearing ability of a player. (<b>sonar.hearing.toggle.other</b> permission needed)
-And don't forget that you need the <b>sonar.hearing.use</b> permission to use your ability when sneaking.
+
+Finally, don't forget that you need the <b>sonar.hearing.use</b> permission to use your ability when sneaking.
