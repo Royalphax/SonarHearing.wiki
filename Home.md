@@ -36,8 +36,8 @@ color: glowing color of the entity. (By default, the color is set according to t
 Nb: "disablePlayers.yml" is a file managed by the plugin, so you haven't to use it.
 
 # Commands
-* /sh — show a presentation of the plugin.
-* /sh [on/off] — enable/disable your hearing ability. (<b>sonar.hearing.toggle</b> permission needed)
-* /sh [on/off] <player> — enable/disable the hearing ability of a player. (<b>sonar.hearing.toggle.other</b> permission needed)
+* `/sh` — show a presentation of the plugin.
+* `/sh [on/off]` — enable/disable your hearing ability. (<b>sonar.hearing.toggle</b> permission needed)
+* `/sh [on/off]` <player> — enable/disable the hearing ability of a player. (<b>sonar.hearing.toggle.other</b> permission needed)
 
 Finally, don't forget that you need the <b>sonar.hearing.use</b> permission to use your ability when sneaking.
