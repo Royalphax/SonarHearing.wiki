@@ -43,4 +43,4 @@ Nb: "disablePlayers.yml" is a file managed by the plugin, so you haven't to use 
 Don't forget that you need the <b>sonar.hearing.use</b> permission to use your ability when sneaking.
 
 # Javadocs
-https://goo.gl/P6Qw9C — _link not always available_
+https://roytreo28.github.io/SonarHearing/
